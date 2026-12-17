@@ -14,7 +14,7 @@ h1{font-size:clamp(2.9rem,7vw,5.1rem)}
 h2{font-size:clamp(2.3rem,5vw,3.5rem)}
 h3{font-size:2rem}
 p{margin:.5em 0 0;max-width:34em;text-wrap:pretty}
-.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:20px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:18px 0;gap:0 20px}
 .top a{display:inline-block;padding:10px 0}
 .word{font-family:Chalk,cursive;font-size:2rem;text-decoration:none}
 .top nav{display:flex;gap:26px}
