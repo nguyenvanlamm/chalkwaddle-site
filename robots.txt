@@ -1,0 +1,6 @@
+# Crawlers read robots.txt only at the host root (repo nguyenvanlamm.github.io).
+# This copy states the policy for this path: every crawler is welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://nguyenvanlamm.github.io/chalkwaddle-site/sitemap.xml

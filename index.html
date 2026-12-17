@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chalkwaddle: Duck Line-Drawing Puzzle for iPhone</title>
+<meta name="description" content="Draw chalk lines across the school yard and let the ducks waddle home. Every duck leaves its colour on the line. 120 puzzles, 60 free. No ads. Coming soon.">
+<link rel="canonical" href="https://nguyenvanlamm.github.io/chalkwaddle-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chalkwaddle">
+<meta property="og:title" content="Chalkwaddle: every duck leaves its colour on the line">
+<meta property="og:description" content="A puzzle for iPhone. Draw chalk lines, send the ducks off, and whoever walks first decides what colour the others come home.">
+<meta property="og:url" content="https://nguyenvanlamm.github.io/chalkwaddle-site/">
+<meta property="og:image" content="https://nguyenvanlamm.github.io/chalkwaddle-site/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Five runner ducks in white, pink, yellow, blue and green walk along a chalk line on red brick">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#A9523B">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/caveat-brush.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Chalkwaddle",
+  "description": "A line-drawing puzzle for iPhone. Draw chalk lines from crates to nests and let the ducks walk. Each line keeps the dust of every duck that crossed it, and the next duck picks it up.",
+  "genre": "Puzzle",
+  "gamePlatform": "iPhone",
+  "operatingSystem": "iOS 15 or later",
+  "applicationCategory": "GameApplication",
+  "playMode": "SinglePlayer",
+  "inLanguage": "en",
+  "url": "https://nguyenvanlamm.github.io/chalkwaddle-site/",
+  "image": "https://nguyenvanlamm.github.io/chalkwaddle-site/assets/share.jpg"
+}
+</script>
+</head>
+<body>
+<header class="wrap top">
+  <a class="word" href="./">Chalkwaddle</a>
+  <nav><a href="#yard">The yard</a><a href="support.html">Support</a></nav>
+</header>
+<main>
+<div class="wrap hero">
+  <div>
+    <h1>Every duck leaves its colour on the line.</h1>
+    <p>Chalkwaddle is a puzzle for iPhone. Draw chalk lines across the school yard, then let the ducks waddle home. Whoever walks first decides what colour the others arrive in.</p>
+    <p class="soon">Coming soon to the App Store</p>
+    <p class="free">60 puzzles free. No ads, no account, no clock.</p>
+  </div>
+  <figure class="yard">
+    <svg viewBox="-6 -40 512 446" role="img" aria-label="A small yard of brick. A pink duck walks from left to right. A white duck has to reach the nest at the top, and that nest wants a pink duck.">
+      <defs>
+        <g id="duck">
+          <path d="M-3,-8L-7,0H0M5,-8L8,0H15" fill="none" stroke="#FF8A1F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M-11,-22L-21,-27Q-19,-17 -10,-13Z"/><path d="M-2,-54C-3,-42 -12,-35 -14,-22C-16,-9 -8,-4 1,-4C12,-4 16,-13 14,-24C12,-34 10,-42 12,-52Z"/>
+          <path d="M-2,-54C-2.600,-46 -5,-41 -8,-37Q-3,-33.500 1,-36.500Q6,-40 11.500,-36C10.500,-42 10.800,-46 12,-52Z" fill="#FFF9EC" stroke="none"/>
+          <path d="M-2,-54C-3,-42 -12,-35 -14,-22C-16,-9 -8,-4 1,-4C12,-4 16,-13 14,-24C12,-34 10,-42 12,-52" fill="none"/>
+          <circle cx="4.500" cy="-55" r="8.600" fill="#FFF9EC"/><path d="M0,-52h10v6h-12Z" fill="#FFF9EC" stroke="none"/>
+          <path d="M11.500,-59Q22,-57 23,-53Q16,-51 11.500,-51.500Z" fill="#FF8A1F"/><circle cx="7" cy="-57" r="1.900" fill="#3A1B12" stroke="none"/>
+        </g>
+        <g id="nest"><ellipse rx="42" ry="33" fill="#D9A648"/><ellipse rx="42" ry="33" fill="none" stroke="#F3CF7E" stroke-width="7" stroke-dasharray="5 7"/><ellipse rx="42" ry="33" fill="none" stroke="#4A2117" stroke-width="3.500"/><ellipse rx="29" ry="21" fill="#FF8FB8" stroke="#4A2117" stroke-width="3"/><circle r="6" fill="#7A1E45"/></g>
+        <g id="crate"><rect x="-40" y="-12" width="80" height="48" rx="4" fill="#C98B4B" stroke="#4A2117" stroke-width="3.500"/><path d="M-40,4H40M-40,20H40" stroke="#4A2117" stroke-width="2.600"/></g>
+      </defs>
+      <g stroke="#FFE7CF" stroke-width="3" opacity=".5"><path d="M94,100h12M100,94v12M194,100h12M200,94v12M294,100h12M300,94v12M394,100h12M400,94v12M94,200h12M100,194v12M194,200h12M200,194v12M294,200h12M300,194v12M394,200h12M400,194v12M94,300h12M100,294v12M194,300h12M200,294v12M294,300h12M300,294v12M394,300h12M400,294v12"/></g>
+      <g id="dust" fill="#FF8FB8" opacity=".62"></g>
+      <g fill="none" stroke="#FFF6E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M50,250H450"/><path id="whiteLine" d="M250,350V50" stroke-dasharray="1 24"/></g>
+      <use href="#nest" x="450" y="250"/><use href="#nest" x="250" y="50"/><use href="#crate" x="50" y="250"/><use href="#crate" x="250" y="350"/>
+      <g stroke="#4A2117" stroke-width="2.600" stroke-linejoin="round">
+        <g id="pink" data-colour="pink" transform="translate(50,264) scale(1.5)"><use href="#duck"/></g>
+        <g id="white" data-colour="white" transform="translate(250,364) scale(1.5)"><use href="#duck"/></g>
+      </g>
+    </svg>
+    <div class="tray">
+      <p id="say" role="status">The top nest wants a pink duck, and yours is white. How should its line run?</p>
+      <button type="button" data-way="straight" aria-pressed="false">Straight up</button>
+      <button type="button" data-way="round" aria-pressed="false">Round to the left</button>
+    </div>
+  </figure>
+</div>
+
+<section class="wrap court" id="yard" aria-labelledby="corners">
+  <h2 id="corners">Six corners of the yard</h2>
+  <p>Each corner has twenty puzzles and one new rule.</p>
+  <ol class="hop">
+    <li data-n="1"><h3>Front Step</h3><p>Dust stays on the line. <small>Free</small></p></li>
+    <li data-n="2"><h3>Hopscotch</h3><p>Two dusts make a new colour. <small>Free</small></p></li>
+    <li data-n="3"><h3>Puddle Corner</h3><p>Water washes a duck white. <small>Free</small></p></li>
+    <li data-n="4"><h3>Bike Shed</h3><p>Crates full of ducks, let out one by one.</p></li>
+    <li data-n="5"><h3>Iron Lids</h3><p>Nothing sticks to iron.</p></li>
+    <li data-n="6"><h3>Last Bell</h3><p>Everything at once.</p></li>
+  </ol>
+</section>
+
+<section class="tell" aria-labelledby="one">
+  <div class="wrap">
+    <h2 id="one">One puzzle, start to finish</h2>
+    <ol class="three">
+      <li><img src="assets/draw.webp" width="780" height="1688" loading="lazy" alt="Puzzle 38 with one chalk line drawn from the yellow duck’s crate to the yellow nest. The tray below shows how much chalk is left."><h3>Draw</h3><p>Drag from crate to nest. Every slab uses up a little of the stick, and there is never much to spare.</p></li>
+      <li><img src="assets/walk.webp" width="780" height="1688" loading="lazy" alt="The same puzzle while the ducks walk. Coloured dust and footprints lie on the slabs they crossed, and a blue duck has turned green on the yellow line."><h3>Waddle</h3><p>All ducks set off together. The blue one crosses a yellow line and comes out green, just as its nest wants.</p></li>
+      <li><img src="assets/home.webp" width="780" height="1688" loading="lazy" alt="All three ducks sit in their nests. The text reads: Everyone’s home. A feather! Only 13 slabs of chalk."><h3>Home</h3><p>Went wrong? The chalk is still there. Change one slab and send them off again. Use little chalk and you earn a feather.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap ask cost">
+  <div aria-labelledby="price" role="region">
+    <h2 id="price">What it costs</h2>
+    <dl>
+      <dt><span>Puzzles 1 to 60</span><span>Free</span></dt>
+      <dd>Front Step, Hopscotch and Puddle Corner, complete.</dd>
+      <dt><span>The Long Summer</span><span>$3.99 once</span></dt>
+      <dd>Puzzles 61 to 120. Yours to keep, and to restore on a new iPhone.</dd>
+      <dt><span>Box of Chalk</span><span>$0.99</span></dt>
+      <dd>Six Guides, which dot the way of one crate, and six Spare Chalks, which add three slabs to one puzzle. Every puzzle can be solved without them.</dd>
+    </dl>
+    <p>Planned US prices. The App Store shows the price in your country before you pay.</p>
+  </div>
+  <div aria-labelledby="faq" role="region">
+    <h2 id="faq" style="margin-bottom:26px">Questions</h2>
+    <details><summary>When can I play it?</summary><p>There is no date yet. It will be on the App Store for iPhones with iOS 15 or later, and this page will link to it.</p></details>
+    <details><summary>Do I have to be quick?</summary><p>No. Nothing moves until you press Waddle. You can pause the ducks, or let them take one step at a time.</p></details>
+    <details><summary>I can’t tell some colours apart.</summary><p>Each dust also has a shape: a circle for pink, a triangle for yellow, a square for blue. Mixed colours show both.</p></details>
+    <details><summary>What do you know about me?</summary><p>Nothing. There is no account, no analytics and no tracking. The <a href="privacy.html">privacy policy</a> is one page long.</p></details>
+    <details><summary>Does it work offline?</summary><p>Yes. Only buying and restoring need the internet.</p></details>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Chalkwaddle</span><span><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a></span></div></footer>
+<script src="yard.js" defer></script>
+</body>
+</html>
