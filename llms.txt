@@ -1,12 +1,12 @@
 # Chalkwaddle
 
-> Chalkwaddle (App Store name "Chalkwaddle: Duck Line Puzzle") is a line-drawing puzzle for iPhone with iOS 15 or later. Ducks sit in crates on a brick school yard. Draw a chalk line from each crate to a nest, press "Waddle!", and all ducks walk at once. Every duck leaves its color as dust on the slabs it crosses, and a duck that crosses there later picks that color up. A puzzle is solved when every duck sits in a nest of its own color. Coming soon to the App Store.
+> Chalkwaddle (App Store name "Chalkwaddle: Duck Line Puzzle") is a line-drawing puzzle for iPhone with iOS 15 or later. Ducks sit in crates on a brick schoolyard. Draw a chalk line from each crate to a nest, press "Waddle!", and all ducks walk at once. Every duck leaves its color as dust on the slabs it crosses, and a duck that crosses there later picks that color up. A puzzle is solved when every duck sits in a nest of its own color. Coming soon to the App Store.
 
-- Colors mix: pink and yellow make orange, pink and blue make violet, yellow and blue make green, all three make brown. Each dust also has a shape (circle, triangle, square), so the game can be played without telling colors apart.
-- Chalk is limited per puzzle. A slab that carries two lines costs one slab of chalk. Solving a puzzle with as little chalk as it needs earns a feather.
+- Colors mix: pink and yellow make orange, pink and blue make violet, yellow and blue make green, all three make brown. Ducks, crates and nests also carry a shape for each color (circle, triangle, square).
+- Chalk is limited per puzzle. A slab that carries two lines costs one slab of chalk. Staying within a puzzle's chalk target earns a feather.
 - A walk that fails costs nothing: the ducks go back, the lines stay, and the game says which duck failed and why.
 - Six corners, 20 puzzles each. Front Step: dust stays on the line. Hopscotch: two dusts make a new color. Puddle Corner: water washes a duck white. Bike Shed: several ducks in one crate. Iron Lids: iron holds no dust. Last Bell: everything at once.
-- Tools: a Guide dots the way of one crate, a Spare Chalk adds three slabs to one puzzle. Every puzzle can be solved without them.
+- Tools: a Guide marks one crate's path with dots, a Spare Chalk adds three slabs to one puzzle. Every puzzle can be solved without them.
 - Puzzles 1 to 60 are free. The Long Summer (one-time purchase, planned $3.99) opens puzzles 61 to 120. The Box of Chalk (planned $0.99) holds six Guides and six Spare Chalks.
 - No ads, no account, no analytics, no timer, no lives. Plays offline. English only.
 
